@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #faf9f6;
+  color: #111827;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[dir="rtl"] {
+  font-family: "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Tahoma", system-ui, sans-serif;
+}
+
+/* Ensure crisp touch targets on low-cost Android devices */
+button,
+a,
+input,
+select,
+textarea {
+  touch-action: manipulation;
+}
