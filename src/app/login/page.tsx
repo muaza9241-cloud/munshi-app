@@ -28,7 +28,7 @@ export default function LoginPage() {
   useEffect(() => {
     if (loading) return;
     if (shop) {
-      router.replace("/");
+      router.replace("/app");
     } else if (userId) {
       router.replace("/onboarding");
     }
@@ -79,7 +79,7 @@ export default function LoginPage() {
     setSubmitting(true);
     try {
       await enterDemoMode();
-      router.replace("/");
+      router.replace("/app");
     } finally {
       setSubmitting(false);
     }

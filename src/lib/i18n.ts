@@ -339,6 +339,24 @@ export interface Dictionary {
     unmuteVoice: string;
     micUnsupported: string;
   };
+  landing: {
+    badge: string;
+    heroTitle: string;
+    heroSubtext: string;
+    ctaPrimary: string;
+    ctaOpenApp: string;
+    ctaLogin: string;
+    heroImgAlt: string;
+    featuresTitle: string;
+    features: { title: string; desc: string }[];
+    howTitle: string;
+    steps: { title: string; desc: string }[];
+    faqTitle: string;
+    faqs: { q: string; a: string }[];
+    contactTitle: string;
+    contactDesc: string;
+    contactWhatsappBtn: string;
+  };
 }
 
 const romanUr: Dictionary = {
@@ -678,6 +696,84 @@ const romanUr: Dictionary = {
     unmuteVoice: "Awaaz Chalu",
     micUnsupported: "Is browser mein mic support nahi — neeche type karein.",
   },
+  landing: {
+    badge: "100% Free • Pakistani Kiryana Shops ke Liye",
+    heroTitle: "Kiryana Store Ka Digital Khata & Hisab",
+    heroSubtext:
+      "Parchi aur register ki jhanjhat khatam karein. Udhaar, cash sale, stock aur rozana munafa apne phone par aasani se rakhein — bina internet ke bhi.",
+    ctaPrimary: "Free Try Karein",
+    ctaOpenApp: "Apna Khata Kholein",
+    ctaLogin: "Login Karein",
+    heroImgAlt: "Munshi Kiryana Digital Khata aur Hisab App ka Icon",
+    featuresTitle: "Dukaan Ke Liye Har Zaroori Sahulat",
+    features: [
+      {
+        title: "Khata / Udhaar",
+        desc: "Gahakon ka udhaar aur wasooli likhein, credit limit warning aur 1-tap WhatsApp reminder bhejein.",
+      },
+      {
+        title: "POS / Fauri Sale",
+        desc: "Tez bill banayein, barcode scan karein, cash ya udhaar par sale darj karein aur receipt share karein.",
+      },
+      {
+        title: "Stock & Alerts",
+        desc: "Har item ka stock aur kharid/farokht qeemat sambhalein — kam stock par fori alert payein.",
+      },
+      {
+        title: "Munafa aur Kharch (P&L)",
+        desc: "Rozana, haftawar aur mahana sale, kharch aur saaf munafa ek nazar mein dekhein.",
+      },
+      {
+        title: "Team Access (Roles)",
+        desc: "Owner, Manager aur Helper roles set karein — helper munafa ya kharid qeemat nahi dekh sakta.",
+      },
+      {
+        title: "Bina Internet Bhi Chale",
+        desc: "Agar net band ho tab bhi entry phone mein save rehti hai aur internet aane par khud sync ho jati hai.",
+      },
+    ],
+    howTitle: "Kaise Kaam Karta Hai",
+    steps: [
+      {
+        title: "1. Free Try Karein ya Dukaan Banayein",
+        desc: "Demo dukaan ek tap mein kholein ya apni kiryana shop ka naam daal kar account shuru karein.",
+      },
+      {
+        title: "2. Udhaar, Sale aur Stock Likhein",
+        desc: "Sirf 3 taps mein gahak ka udhaar, wasooli, POS bill aur dukaan ke kharch darj karein.",
+      },
+      {
+        title: "3. WhatsApp Reminder & Din Band",
+        desc: "Overdue gahakon ko WhatsApp yaad-dehani bhejein aur raat ko 1 click mein rozana closing dekhein.",
+      },
+    ],
+    faqTitle: "Aam Sawalat (FAQ)",
+    faqs: [
+      {
+        q: "Kya Munshi app bilkul free hai?",
+        a: "Ji haan, chhoti kiryana dukaanon ke liye Munshi 100% free hai — bina kisi mahana fees ke.",
+      },
+      {
+        q: "Agar dukaan mein internet band ho jaye to kya hoga?",
+        a: "Koi masla nahi. Aapka saara hisaab pehle phone mein mehfooz hota hai aur internet aane par khud sync ho jata hai.",
+      },
+      {
+        q: "Kya mera data mehfooz rahega aur doosri dukaan dekh sakti hai?",
+        a: "Har dukaan ka data alag aur mehfooz rehta hai. Koi doosri dukaan aapke gahak ya hisaab nahi dekh sakti.",
+      },
+      {
+        q: "Kya main apne staff (helper) ko alag access de sakta hoon?",
+        a: "Ji haan. Helper sirf sale aur khata entry kar sakta hai — woh aapka munafa, kharid qeemat ya CSV backup nahi dekh sakta.",
+      },
+      {
+        q: "Kya ghalti se likhi hui entry theek ho sakti hai?",
+        a: "Ji haan, kisi bhi ghalat entry ko wajah likh kar Undo (Void) kiya ja sakta hai aur uska mukammal audit record mehfooz rehta hai.",
+      },
+    ],
+    contactTitle: "Madad ya Mashwara Chahiye?",
+    contactDesc: "Kisi bhi sawal ya feedback ke liye WhatsApp par rabta karein.",
+    contactWhatsappBtn: "WhatsApp par Rabta Karein",
+  },
 };
 
 const urdu: Dictionary = {
@@ -1015,6 +1111,84 @@ const urdu: Dictionary = {
     muteVoice: "آواز بند",
     unmuteVoice: "آواز چالو",
     micUnsupported: "اس براؤزر میں مائیک دستیاب نہیں — نیچے ٹائپ کریں۔",
+  },
+  landing: {
+    badge: "100% مفت • پاکستانی کریانہ دکانوں کے لیے",
+    heroTitle: "Kiryana Store Ka Digital Khata & Hisab",
+    heroSubtext:
+      "رجسٹر اور پرچی کی جھنجھٹ ختم کریں۔ ادھار، نقد سیل، اسٹاک اور روزانہ منافع اپنے فون پر آسانی سے رکھیں — انٹرنیٹ کے بغیر بھی۔",
+    ctaPrimary: "Free Try Karein",
+    ctaOpenApp: "اپنا کھاتہ کھولیں",
+    ctaLogin: "لاگ ان کریں",
+    heroImgAlt: "منشی کریانہ ڈیجیٹل کھاتہ ایپ کا آئیکن",
+    featuresTitle: "دکان کے لیے ہر ضروری سہولت",
+    features: [
+      {
+        title: "کھاتہ / ادھار",
+        desc: "گاہکوں کا ادھار اور وصولی لکھیں، ادھار حد کی وارننگ اور 1 کلک میں واٹس ایپ یاد دہانی بھیجیں۔",
+      },
+      {
+        title: "فوری سیل / POS",
+        desc: "تیز بل بنائیں، بارکوڈ اسکین کریں، نقد یا ادھار پر سیل درج کریں اور رسید شیئر کریں۔",
+      },
+      {
+        title: "اسٹاک اور الرٹس",
+        desc: "ہر آئٹم کا اسٹاک اور خرید و فروخت کی قیمت سنبھالیں — کم اسٹاک پر فوری الرٹ پائیں۔",
+      },
+      {
+        title: "منافع اور اخراجات (P&L)",
+        desc: "روزانہ، ہفتہ وار اور ماہانہ سیل، خرچ اور خالص منافع ایک نظر میں دیکھیں۔",
+      },
+      {
+        title: "ٹیم ایکسیس (رولز)",
+        desc: "Owner، Manager اور Helper رولز سیٹ کریں — ہیلپر منافع یا خرید قیمت نہیں دیکھ سکتا۔",
+      },
+      {
+        title: "بغیر انٹرنیٹ بھی چلے",
+        desc: "اگر نیٹ بند ہو تب بھی اندراج فون میں محفوظ رہتا ہے اور انٹرنیٹ آنے پر خود سنک ہو جاتا ہے۔",
+      },
+    ],
+    howTitle: "Kaise Kaam Karta Hai",
+    steps: [
+      {
+        title: "1. مفت آزمائیں یا دکان بنائیں",
+        desc: "ایک کلک میں ڈیمو دکان کھولیں یا اپنی کریانہ دکان کا نام ڈال کر کھاتہ شروع کریں۔",
+      },
+      {
+        title: "2. ادھار، سیل اور اسٹاک لکھیں",
+        desc: "صرف چند سیکنڈ میں گاہک کا ادھار، وصولی، بل اور دکان کے اخراجات درج کریں۔",
+      },
+      {
+        title: "3. واٹس ایپ یاد دہانی اور کلوزنگ",
+        desc: "تاخیر والے گاہکوں کو واٹس ایپ پیغام بھیجیں اور رات کو روزانہ کلوزنگ دیکھیں۔",
+      },
+    ],
+    faqTitle: "عام سوالات (FAQ)",
+    faqs: [
+      {
+        q: "کیا منشی ایپ بالکل مفت ہے؟",
+        a: "جی ہاں، چھوٹی کریانہ دکانوں کے لیے منشی 100% مفت ہے — بغیر کسی ماہانہ فیس کے۔",
+      },
+      {
+        q: "انٹرنیٹ بند ہونے پر کیا ہوگا؟",
+        a: "کوئی مسئلہ نہیں۔ تمام اندراجات پہلے فون میں محفوظ ہوتے ہیں اور انٹرنیٹ آنے پر خود سنک ہو جاتے ہیں۔",
+      },
+      {
+        q: "کیا میرا ڈیٹا محفوظ رہے گا؟",
+        a: "ہر دکان کا کھاتہ الگ اور محفوظ رہتا ہے۔ کوئی دوسری دکان آپ کا حساب نہیں دیکھ سکتی۔",
+      },
+      {
+        q: "کیا اسٹاف (ہیلپر) کے لیے الگ اختیار ملتا ہے؟",
+        a: "جی ہاں۔ ہیلپر صرف سیل اور کھاتہ لکھ سکتا ہے — منافع، خرید قیمت یا بیک اپ نہیں دیکھ سکتا۔",
+      },
+      {
+        q: "غلطی سے لکھا اندراج کیسے ٹھیک ہوگا؟",
+        a: "کسی بھی غلط اندراج کو وجہ لکھ کر منسوخ (Undo) کیا جا سکتا ہے اور آڈٹ لاگ محفوظ رہتا ہے۔",
+      },
+    ],
+    contactTitle: "مدد یا مشورہ چاہیے؟",
+    contactDesc: "کسی بھی سوال یا تجویز کے لیے واٹس ایپ پر رابطہ کریں۔",
+    contactWhatsappBtn: "واٹس ایپ پر رابطہ کریں",
   },
 };
 
@@ -1354,6 +1528,84 @@ const english: Dictionary = {
     muteVoice: "Mute Voice",
     unmuteVoice: "Unmute Voice",
     micUnsupported: "Microphone is not supported in this browser — type below.",
+  },
+  landing: {
+    badge: "100% Free • Built for Pakistani Kiryana Stores",
+    heroTitle: "Kiryana Store Ka Digital Khata & Hisab",
+    heroSubtext:
+      "Replace paper registers with an easy phone khata. Track customer udhaar, fast POS sales, inventory, and daily profit — even when offline.",
+    ctaPrimary: "Free Try Karein",
+    ctaOpenApp: "Open My Khata",
+    ctaLogin: "Sign In",
+    heroImgAlt: "Munshi Kiryana Digital Khata App Icon",
+    featuresTitle: "Everything Your Kiryana Shop Needs",
+    features: [
+      {
+        title: "Khata / Udhaar",
+        desc: "Record credit and payments cleanly, get credit-limit warnings, and send 1-tap WhatsApp reminders.",
+      },
+      {
+        title: "POS / Quick Sale",
+        desc: "Build fast bills with barcode scan, sell on cash or udhaar, and share receipts via WhatsApp.",
+      },
+      {
+        title: "Stock & Low Alerts",
+        desc: "Track item quantities, units, and buy/sell prices with automatic low-stock alerts.",
+      },
+      {
+        title: "Profit & Expenses (P&L)",
+        desc: "View daily, weekly, and monthly sales, COGS, shop expenses, and net profit clearly.",
+      },
+      {
+        title: "Team Access (Roles)",
+        desc: "Assign Owner, Manager, or Helper roles — helpers cannot view profit, buy prices, or exports.",
+      },
+      {
+        title: "Works Offline",
+        desc: "Keep working during internet drops; changes save on your device and sync automatically later.",
+      },
+    ],
+    howTitle: "Kaise Kaam Karta Hai",
+    steps: [
+      {
+        title: "1. Try Free or Create Your Shop",
+        desc: "Open the synthetic Demo Store in one tap or set up your own kiryana store in 1 minute.",
+      },
+      {
+        title: "2. Record Udhaar, Sales & Stock",
+        desc: "Log customer udhaar, payments, quick POS bills, purchases, and daily shop expenses in seconds.",
+      },
+      {
+        title: "3. Send Reminders & Close the Day",
+        desc: "Follow up with overdue customers on WhatsApp and review your daily cash closing summary.",
+      },
+    ],
+    faqTitle: "Frequently Asked Questions",
+    faqs: [
+      {
+        q: "Is Munshi really free for kiryana shops?",
+        a: "Yes, Munshi is 100% free with no monthly subscription fees for small Pakistani kiryana stores.",
+      },
+      {
+        q: "What happens if my shop loses internet?",
+        a: "Everything saves locally on your phone immediately and syncs automatically once internet returns.",
+      },
+      {
+        q: "Is my shop data private?",
+        a: "Yes. Each shop is strictly isolated so no other store can view your customers, ledger, or sales.",
+      },
+      {
+        q: "Can I restrict what my shop helper sees?",
+        a: "Yes. Helper accounts can record sales and khata entries, while profit, buy prices, and exports stay hidden.",
+      },
+      {
+        q: "Can I undo a mistaken entry?",
+        a: "Yes. Any mistaken ledger entry can be voided with a reason while preserving a full audit log.",
+      },
+    ],
+    contactTitle: "Need Help or Have Feedback?",
+    contactDesc: "Message us on WhatsApp for support or feature suggestions.",
+    contactWhatsappBtn: "Contact on WhatsApp",
   },
 };
 

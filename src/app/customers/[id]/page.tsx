@@ -228,7 +228,7 @@ export default function CustomerDetailPage() {
       <div className="py-12 text-center space-y-4">
         <p className="text-gray-600 font-medium">{dict.dashboard.noCustomers}</p>
         <Link
-          href="/"
+          href="/app"
           className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-blue-900 text-white font-bold"
         >
           <ArrowLeft className="w-4 h-4 rtl:rotate-180" />
@@ -249,7 +249,7 @@ export default function CustomerDetailPage() {
     <div className="space-y-4">
       {/* Back Button */}
       <Link
-        href="/"
+        href="/app"
         className="inline-flex items-center gap-2 text-sm font-bold text-blue-900 hover:underline py-1"
       >
         <ArrowLeft className="w-4 h-4 rtl:rotate-180" />

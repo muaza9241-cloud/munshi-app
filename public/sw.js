@@ -1,6 +1,7 @@
-const CACHE_NAME = "munshi-pwa-v2";
+const CACHE_NAME = "munshi-pwa-v3";
 const APP_SHELL = [
   "/",
+  "/app",
   "/login",
   "/onboarding",
   "/sales",

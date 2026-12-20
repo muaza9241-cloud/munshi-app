@@ -33,7 +33,7 @@ export default function OnboardingPage() {
   useEffect(() => {
     if (loading) return;
     if (shop) {
-      router.replace("/");
+      router.replace("/app");
     } else if (!userId) {
       router.replace("/login");
     }
@@ -96,7 +96,7 @@ export default function OnboardingPage() {
         await setActiveShop(newShop, "demo", userId);
       }
 
-      router.replace("/");
+      router.replace("/app");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Could not save shop");
     } finally {

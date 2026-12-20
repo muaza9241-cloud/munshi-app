@@ -54,13 +54,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     router.push("/login");
   };
 
+  const isPublicLanding = pathname === "/";
+
   const isActive = (href: string) => {
-    if (href === "/") return pathname === "/" || pathname.startsWith("/customers");
+    if (href === "/app") return pathname === "/app" || pathname.startsWith("/customers");
     return pathname.startsWith(href);
   };
 
   const bottomTabs = [
-    { href: "/", label: dict.nav.khata, icon: BookOpen },
+    { href: "/app", label: dict.nav.khata, icon: BookOpen },
     { href: "/sales", label: dict.nav.sales, icon: ShoppingCart },
     { href: "/stock", label: dict.nav.stock, icon: Package },
     { href: "/closing", label: dict.nav.closing, icon: CalendarCheck2 },
@@ -83,16 +85,16 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       {/* Top Sticky App Bar (Hidden when printing) */}
       <header className="sticky top-0 z-30 bg-blue-900 text-white shadow-md print:hidden">
         <div className="max-w-3xl mx-auto px-3 py-3 flex flex-wrap items-center justify-between gap-2">
-          <Link href="/" className="flex items-center gap-2 min-w-0">
+          <Link href={shop ? "/app" : "/"} className="flex items-center gap-2 min-w-0">
             <div className="w-10 h-10 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
               <BookOpen className="w-6 h-6 text-white" />
             </div>
             <div className="min-w-0">
               <div className="font-bold text-lg leading-tight truncate">
-                {shop ? shop.name : dict.appName}
+                {shop && !isPublicLanding ? shop.name : dict.appName}
               </div>
               <div className="text-xs text-blue-100 truncate">
-                {shop
+                {shop && !isPublicLanding
                   ? `${actorName} • ${getRoleLabel(language, activeRole)}`
                   : dict.tagline}
               </div>
@@ -125,7 +127,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               })}
             </div>
 
-            {shop && (
+            {shop && !isPublicLanding && (
               <button
                 type="button"
                 onClick={handleSignOut}
@@ -140,7 +142,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </div>
 
         {/* Offline / Sync Status Strip */}
-        {shop && (
+        {shop && !isPublicLanding && (
           <div className="bg-slate-900 text-white border-t border-white/10">
             <div className="max-w-3xl mx-auto px-3 py-1.5 flex items-center justify-between gap-2 text-xs">
               <div className="flex items-center gap-1.5">
@@ -187,7 +189,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         )}
 
         {/* Quick Desktop / Tablet Secondary Strip */}
-        {shop && (
+        {shop && !isPublicLanding && (
           <nav className="hidden sm:block bg-white text-gray-700 border-b border-gray-200">
             <div className="max-w-3xl mx-auto px-3 flex items-center gap-1 overflow-x-auto py-1.5">
               {[...bottomTabs, ...moreLinks].map((item) => {
@@ -230,7 +232,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </footer>
 
       {/* Mobile Bottom Navigation Bar */}
-      {shop && (
+      {shop && !isPublicLanding && (
         <nav className="sm:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-gray-200 shadow-lg print:hidden">
           <div className="grid grid-cols-5 h-16">
             {bottomTabs.map((tab) => {
@@ -292,7 +294,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         </nav>
       )}
       {/* Global Floating Munshi Assistant Button */}
-      {shop && (
+      {shop && !isPublicLanding && (
         <>
           <button
             type="button"
