@@ -1,4 +1,4 @@
-const CACHE_NAME = "munshi-pwa-v3";
+const CACHE_NAME = "munshi-pwa-v4";
 const APP_SHELL = [
   "/",
   "/app",
@@ -10,7 +10,10 @@ const APP_SHELL = [
   "/reports",
   "/closing",
   "/settings",
-  "/manifest.json",
+  "/manifest.webmanifest",
+  "/icon-192x192.png",
+  "/icon-512x512.png",
+  "/apple-touch-icon.png",
   "/icon.svg",
 ];
 
